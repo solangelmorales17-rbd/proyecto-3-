@@ -1,0 +1,5 @@
+Repositorio: Es el espacio digital donde se guarda todo tu proyecto. No solo guarda la última versión, sino que mantiene un archivo histórico de cada cambio que has hecho desde el primer día, permitiendo que el trabajo sea organizado y recuperable.
+
+Commit: Es una confirmación de cambios. Funciona como un punto de guardado oficial en la historia del proyecto. Cada vez que haces un commit, dejas una huella clara de qué modificaste, facilitando la trazabilidad del desarrollo.
+
+Push: Es la acción de empujar o subir tus avances desde tu computadora hacia el servidor remoto (GitHub). Es el paso esencial para que tu docente pueda ver tu entrega y para que tu trabajo quede respaldado fuera de tu PC.
